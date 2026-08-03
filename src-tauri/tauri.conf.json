@@ -1,0 +1,47 @@
+{
+  "productName": "WorkScanner",
+  "version": "0.1.0",
+  "identifier": "com.workscanner.desktop",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "WorkScanner",
+        "width": 760,
+        "height": 620,
+        "minWidth": 640,
+        "minHeight": 500,
+        "resizable": true,
+        "fullscreen": false
+      }
+    ],
+    "security": {
+      "csp": null
+    },
+    "macOSPrivateApi": true
+  },
+  "bundle": {
+    "active": true,
+    "targets": "all",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "entitlements": "entitlements.plist",
+      "exceptionDomain": "localhost",
+      "frameworks": [],
+      "minimumSystemVersion": "13.0",
+      "signingIdentity": null
+    },
+    "resources": []
+  }
+}
